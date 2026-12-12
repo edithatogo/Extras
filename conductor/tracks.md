@@ -81,3 +81,7 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ## [x] Track: Mixxx no-admin package-manager posture
 *Link: [./tracks/mixxx_20260615/](./tracks/mixxx_20260615/)*
+
+## [~] Track: Adopt source-only merge-conflict observation for this fork
+*Link: [./tracks/merge_conflict_observer_20261202/](./tracks/merge_conflict_observer_20261202/)*
+*Issue: [https://github.com/edithatogo/repository-standards/issues/274](https://github.com/edithatogo/repository-standards/issues/274). Native integration and receiving-master evidence remain pending.*
